@@ -1,0 +1,6 @@
+{
+  "name": "BudgetWise",
+  "description": "An elegant, offline-first Expense & Budget Tracker featuring a Spending Trend Graph, gold-themed Savings Vault, Category budgets, offline PWA capabilities, customizable profile dashboard, and detailed ledger transaction logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,24 @@
+{
+  "short_name": "BudgetWise",
+  "name": "BudgetWise Expense & Budget Tracker",
+  "description": "Smart personal budgeting, beautiful savings vaults, and custom financial alerts.",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/isometric/512/wallet.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://img.icons8.com/isometric/192/wallet.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0f172a",
+  "theme_color": "#f59e0b",
+  "display": "standalone",
+  "orientation": "portrait"
+}

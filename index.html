@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BudgetWise — Smart Expense Tracker & Savings Vault</title>
+    <!-- manifest file link for PWA compatibility -->
+    <link rel="manifest" href="/manifest.json" />
+    <!-- theme colors -->
+    <meta name="theme-color" content="#f59e0b" />
+    <link rel="icon" type="image/png" href="https://img.icons8.com/isometric/192/wallet.png" />
+    <!-- Preconnect design fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  </head>
+  <body class="bg-slate-50 text-slate-900 transition-colors duration-300">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      // Register Service Worker for true Offline support & home installation parameters
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker
+            .register("/sw.js")
+            .then((registration) => {
+              console.log("BudgetWise PWA Service Worker registered with scope:", registration.scope);
+            })
+            .catch((error) => {
+              console.error("BudgetWise PWA Service Worker registration failure:", error);
+            });
+        });
+      }
+    </script>
+  </body>
+</html>
